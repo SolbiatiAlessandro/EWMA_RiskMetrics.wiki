@@ -6,9 +6,10 @@ This software use RiskMetrics™ volatility model to compute the risk associated
 Website of the project https://solbiatialessandro.github.io
 
 The project is mainly divided in two parts
-* **R-code** : it's the core of the software, basically is the "computation" part
-* **Utility** : it's the usage-oriented part of the software, includes all the utilities to make the computations happening
+* [**R-code**](https://github.com/SolbiatiAlessandro/EWMA-RiskMetrics/wiki/R-Code) : it's the core of the software, basically is the "computation" part
+* [**Utility**](https://github.com/SolbiatiAlessandro/EWMA-RiskMetrics/wiki/R-Code) : it's the usage-oriented part of the software, includes all the utilities to make the computations happening
 
 Here is a list of all the functions of the software
 
 ***
+
