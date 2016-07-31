@@ -7,14 +7,14 @@ The general algorithm is implemented in the main.R file, in the EWMA_RiskMetrics
 
 ***
 
-1. Given a serie of historical data calculate its returns
+1. Given a serie of historical data calculate its **returns()**
 
-2. Compute the returns’ conditioned volatility with the EWMA formula –> calc_Volatility()
+2. Compute the returns’ conditioned volatility with the EWMA formula –> **calc_Volatility()**
 
-3. VaR_Z estimations from volatility with 3 different methods -> calc_VaR(np / norm /t)
+3. VaR_Z estimations from volatility with 3 different methods -> **calc_VaR(np / norm /t)**
 
 4. Compute conditioned VaR serie from VaR_Z
 
-5. Backtesting -> exe_backtesting() on the estimated VaR
+5. Backtesting -> **exe_backtesting()** on the estimated VaR
 
 6. Output VaR and test’s p-value 
