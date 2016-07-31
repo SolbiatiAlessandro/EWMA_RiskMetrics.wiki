@@ -13,3 +13,9 @@ Here is a list of all the functions of the software
 
 ***
 
+## R-code
+* [R: calc_VaRnorm()](https://github.com/SolbiatiAlessandro/EWMA-RiskMetrics/wiki/R:-calc_VaRnorm())
+* [R: calc_VaRnp()](https://github.com/SolbiatiAlessandro/EWMA-RiskMetrics/wiki/R:-calc_VaRnorm())
+* [R: calc_VaRt()](https://github.com/SolbiatiAlessandro/EWMA-RiskMetrics/wiki/R:-calc_VaRt())
+* [R: calc_Volatility()](https://github.com/SolbiatiAlessandro/EWMA-RiskMetrics/wiki/R:-calc_Volatility())
+* [R: exe_backtesting()](https://github.com/SolbiatiAlessandro/EWMA-RiskMetrics/wiki/R:-exe_backtesting())
