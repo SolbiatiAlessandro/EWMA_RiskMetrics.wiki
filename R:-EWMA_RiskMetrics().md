@@ -4,9 +4,9 @@ EWMA_RiskMetrics <- function(Serie,conf,usage,s_startdate,s_enddate,VaR)
 
 ##Description
 
-EWMA_RiskMetrics main function: computes and tests all the processes of the EWMA Volatility and VaR estimations
-The function return an matrix 'EWMA_result'
-To obtain the p-value of the binomial test on the effectiviness of the computed Value at Risk use "as.numeric(EWMA_RiskMetrics(...)%p.value[1])"
+EWMA_RiskMetrics main function: computes and tests all the processes of the EWMA Volatility and VaR estimations.
+
+NOTE: The function return a matrix 'EWMA_result'. To obtain the p-value of the binomial test on the effectiviness of the computed Value at Risk use "as.numeric(EWMA_RiskMetrics(...)%p.value[1])"
 
 ***
 
@@ -20,9 +20,9 @@ To obtain the p-value of the binomial test on the effectiviness of the computed 
 
 ##ARGUMENTS:
 
-Serie –> the time-serie object with financial data
-cons -> confidence level
-usage -> methods for the VaR calculation
-start_date -> start date for the statistical sample
-end_date -> end date for the statistical sample
-VaR -> TRUE/FALSE to compute VAR/ES
+* Serie –> the time-serie object with financial data
+* cons -> confidence level
+* usage -> methods for the VaR calculation
+* start_date -> start date for the statistical sample
+* end_date -> end date for the statistical sample
+* VaR -> TRUE/FALSE to compute VAR/ES
