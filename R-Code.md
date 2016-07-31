@@ -5,7 +5,7 @@ Up to now there are 5 sub-functions and 1 main function.
 
 The general algorithm is implemented in the main.R file, in the EWMA_RiskMetrics() function. It proceeds as follow:
 
-###
+***
 
 1. Given a serie of historical data calculate its returns
 
