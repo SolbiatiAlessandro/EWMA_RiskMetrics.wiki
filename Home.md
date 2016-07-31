@@ -19,3 +19,11 @@ Here is a list of all the functions of the software
 * [R: calc_VaRt()](https://github.com/SolbiatiAlessandro/EWMA-RiskMetrics/wiki/R:-calc_VaRt())
 * [R: calc_Volatility()](https://github.com/SolbiatiAlessandro/EWMA-RiskMetrics/wiki/R:-calc_Volatility())
 * [R: exe_backtesting()](https://github.com/SolbiatiAlessandro/EWMA-RiskMetrics/wiki/R:-exe_backtesting())
+* [R: EWMA_RiskMetrics()](https://github.com/SolbiatliAlessandro/EWMA-RiskMetrics/wiki/R:-EWMA_RiskMetrics())
+
+##Utility
+* [U: getprice()](https://github.com/SolbiatiAlessandro/EWMA-RiskMetrics/wiki/U:-getprice())
+* [U: pvs_mat()](https://github.com/SolbiatiAlessandro/EWMA-RiskMetrics/wiki/U:-pvs_mat())
+* [U: max_pv()](https://github.com/SolbiatiAlessandro/EWMA-RiskMetrics/wiki/U:-max_pv())
+* [U: study()](https://github.com/SolbiatiAlessandro/EWMA-RiskMetrics/wiki/U:-study())
+* [U: display_study()](https://github.com/SolbiatiAlessandro/EWMA-RiskMetrics/wiki/U:-display_study())
